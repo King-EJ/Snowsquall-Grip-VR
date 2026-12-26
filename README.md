@@ -26,17 +26,22 @@ ALREADY SET FOR THIS GAME (done once on the first start)
 CONTROLS
  - Sprint: HOLD the left stick click (L3), let go = walk. Speed and button: VR settings > Cheats
    ([Controls] SprintButton / SprintSpeed in the cfg).
- - The mod's own VR flashlight: any button you like: VR settings > Flashlight > button + button mode
+ - The mod's own VR flashlight: (defult hold left grip) any button you like: VR settings > Flashlight > button + button mode
    (Press / LongPress / Hold) ([Flashlight] Button / ButtonMode in the cfg).
  - Right stick click: 1st / 3rd person
  - 1st person: 6DoF, his arms follow your controllers (no arms in game you only see shadow), right stick turns, left stick walks where you look
  - Laser / laser line: on / off with a button ([Laser] in the cfg: button and Press / LongPress / Hold)
+ - Laser / dot on/off left grip+B 
  - Both stick clicks: re-centre (hold = VR settings menu, grips switch tabs)
 
 Issues
 -
   * monster take a long time to catch you even those he caught up he just hover around you
-  * 
+  * cant see main menu, HUD on empty screen off in VR settings menu
+  * cant see in game (transparent blue HUD blocks view) HUD on empty screen  in VR settings menu
+<img width="500" height="300" alt="to see main menu" src="https://github.com/user-attachments/assets/ca72f283-4204-4968-a576-48d279bb0192" /><img width="500" height="300" alt="to see in game" src="https://github.com/user-attachments/assets/a4f15b68-1527-4cab-8194-088076b9de1f" />
+
+
 
 
 
